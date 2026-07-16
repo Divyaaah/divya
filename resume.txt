@@ -1,0 +1,38 @@
+Divya K
+Computer Science Engineering Student
+Aspiring Data Analyst | Python Developer | AI Enthusiast
+
+Email: divyaofc55@gmail.com
+Phone: +91 93423 63600
+LinkedIn: linkedin.com/in/divya-k
+LeetCode: leetcode.com/u/DivyaK5506
+
+Summary:
+Passionate Computer Science Engineering student with knowledge in Python, Java, and C++. Interested in Data Analytics, Artificial Intelligence, Machine Learning, and Generative AI.
+
+Education:
+Bachelor of Engineering (Computer Science and Engineering)
+SNS College of Engineering
+2024 - 2028
+CGPA: 8.14 / 10
+
+Higher Secondary Certificate (HSC)
+Vivekananda Matric Higher Secondary School
+2023 - 2024
+Percentage: 85%
+
+Skills:
+Python, Java, C++, Data Analysis, Microsoft Excel, SQL (Basic), JavaFX, Canva, Figma
+
+Projects:
+- Expense Tracker with Graph Output
+- Donour Hub
+
+Experience:
+- Data Analytics Intern at EDU TANTR
+- Java Programming Virtual Intern at CodSoft
+
+Certifications:
+- IBM Enterprise Design Thinking Co-Creator
+- NASSCOM Digital Edge 101
+- Microsoft Azure AI Fundamentals (AI-900)
